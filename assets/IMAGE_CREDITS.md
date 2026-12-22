@@ -14,3 +14,4 @@
 | day4-crocodile.jpg | [Commons: Million stones park and crocodile farm…](https://commons.wikimedia.org/wiki/File:Million_stones_park_and_crocodile_farm_in_Pattaya_01.JPG) | see file page |
 | hotel-pattaya.jpg | [Brighton Grand 공식 사이트](https://www.brightongroups.com/pattaya) 제공 전경 | 호텔 공식 (로컬 호스팅) |
 | hotel-bangkok.jpg | Golden Tulip Sovereign Hotel Bangkok 공식 전경 (IcePortal 75029770) | 호텔 공식 (로컬 호스팅) |
+| guidebook-qr.png | 로컬 생성 QR · https://indadady.github.io/270309_Bangkok/ | 자체 생성 |
